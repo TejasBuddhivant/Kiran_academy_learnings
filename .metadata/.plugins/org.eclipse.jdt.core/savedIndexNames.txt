@@ -1,0 +1,7 @@
+INDEX VERSION 1.134+T:\the kiran Academy\.metadata\.plugins\org.eclipse.jdt.core
+249480375.index
+3850458982.index
+1865797976.index
+873315921.index
+3052139143.index
+2274423184.index

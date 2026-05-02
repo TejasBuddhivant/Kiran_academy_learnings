@@ -1,0 +1,5 @@
+package com.DAOimpl;
+
+public class DepartmentDAOimpl {
+
+}

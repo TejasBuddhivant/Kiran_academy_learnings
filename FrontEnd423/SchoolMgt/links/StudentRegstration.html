@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="masterCss.css">
+    <title>Student Registration</title>
+</head>
+<body>
+    <h1>Student Registration</h1>
+    <form action="" method="post" onsubmit="showDetails()">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" required><br><br>
+      
+        
+        <label for="mail">mail id</label>
+        <input type="email" name="mail" id="mail" required><br><br>
+        
+        <label for="phoneNo">Phone Number:</label>
+        <input type="text" id="phoneNo" name="phoneNo" required><br><br>
+        <label for="UserName">User Name:</label>
+        <input type="text" id="UserName" name="UserName" required><br><br>
+        <label for="Password">Password:</label>
+        <input type="password" id="Password" name="Password" required><br><br>
+        
+                    <label for="Gender">Gender:</label>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+             
+        
+                    <label for="grade">Grade:</label>
+                    <select name="grade" id="grade">
+                        <option value="1">Grade 1</option>
+                        <option value="2">Grade 2</option>
+                        <option value="3">Grade 3</option>
+                        <!-- Add more options as needed -->
+                    </select>
+<br><br>
+        <input type="submit" value="Register">
+    </form>
+    <script src="/SchoolMgt/js/StudentRestration.js"></script>
+</body>
+</html>

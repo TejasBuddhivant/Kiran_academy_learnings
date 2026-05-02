@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+
+    <style>
+
+        /* ===== RESET ===== */
+        *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Segoe UI',sans-serif;
+        }
+
+        /* ===== BODY ===== */
+        body{
+        background:linear-gradient(135deg,#000,#111,#1c1c1c);
+        color:white;
+        height:100vh;
+        overflow:hidden;
+        }
+
+        /* ===== NAVBAR ===== */
+        nav{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:20px 60px;
+        background:rgba(0,0,0,0.6);
+        border-bottom:1px solid #222;
+        }
+
+        .logo{
+        font-size:22px;
+        font-weight:bold;
+        color:#00ffd5;
+        letter-spacing:1px;
+        }
+
+        .login-btn{
+        text-decoration:none;
+        color:white;
+        border:1px solid #00ffd5;
+        padding:8px 18px;
+        border-radius:25px;
+        transition:.3s;
+        }
+
+        .login-btn:hover{
+        background:#00ffd5;
+        color:black;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero{
+        height:85vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:20px;
+        }
+
+        .hero h1{
+        font-size:50px;
+        margin-bottom:20px;
+        animation:fadeIn 1.5s ease;
+        }
+
+        .hero span{
+        color:#00ffd5;
+        }
+
+        .hero p{
+        width:60%;
+        color:#bbb;
+        margin-bottom:30px;
+        line-height:1.6;
+        animation:fadeIn 2s ease;
+        }
+
+        /* ===== BUTTON ===== */
+        .start-btn{
+        text-decoration:none;
+        padding:14px 35px;
+        background:#00ffd5;
+        color:black;
+        border-radius:30px;
+        font-size:18px;
+        font-weight:bold;
+        transition:.3s;
+        }
+
+        .start-btn:hover{
+        transform:scale(1.1);
+        box-shadow:0 0 20px #00ffd5;
+        }
+
+        /* ===== FLOATING EFFECT ===== */
+        .circle{
+        position:absolute;
+        border-radius:50%;
+        background:rgba(0,255,213,0.08);
+        animation:float 10s infinite linear;
+        }
+
+        .circle:nth-child(1){
+        width:200px;height:200px;
+        top:10%;left:10%;
+        }
+
+        .circle:nth-child(2){
+        width:150px;height:150px;
+        bottom:15%;right:15%;
+        }
+
+        .circle:nth-child(3){
+        width:100px;height:100px;
+        top:60%;left:70%;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeIn{
+        from{opacity:0;transform:translateY(20px);}
+        to{opacity:1;transform:translateY(0);}
+        }
+
+        @keyframes float{
+        0%{transform:translateY(0);}
+        50%{transform:translateY(-25px);}
+        100%{transform:translateY(0);}
+        }
+
+        footer{
+        position:absolute;
+        bottom:20px;
+        width:100%;
+        text-align:center;
+        color:#777;
+        font-size:14px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- Background Effects -->
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<!-- Navbar -->
+
+<nav>
+    <div class="logo">Employee MGT System</div>
+    <a href="links/login.html" class="login-btn">Login</a>
+</nav>
+
+<!-- Hero Section -->
+
+<div class="hero">
+
+    <h1>Welcome to <span>Employee Management System</span></h1>
+
+    <p>
+        A modern web-based platform to manage employees efficiently.
+        Add, update, search, and monitor employee records through
+        a powerful and secure admin dashboard.
+    </p>
+
+    <a href="links/login.html" class="start-btn">Get Started</a>
+
+</div>
+
+<footer>
+    © 2026 Employee Management System | Designed by Tej
+</footer>
+
+<script>
+
+    /* Typing Animation */
+    const title = document.querySelector(".hero h1");
+    const text = title.innerText;
+    title.innerText="";
+
+    let i=0;
+    function typing(){
+    if(i<text.length){
+    title.innerText+=text.charAt(i);
+    i++;
+    setTimeout(typing,35);
+    }
+    }
+    typing();
+
+</script>
+
+</body>
+</html>

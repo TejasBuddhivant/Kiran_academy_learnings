@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.AbstaractClasses.Practice.QuestionNo1&apos; to &apos;QuestionNo1main&apos;&#x0D;&#x0A;- Original project: &apos;project_no1&apos;&#x0D;&#x0A;- Original element: &apos;com.AbstaractClasses.Practice.QuestionNo1&apos;&#x0D;&#x0A;- Renamed element: &apos;com.AbstaractClasses.Practice.QuestionNo1main&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;QuestionNo1&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java&lt;com.AbstaractClasses.Practice{QuestionNo1.java[QuestionNo1" matchStrategy="1" name="QuestionNo1main" qualified="false" references="true" similarDeclarations="false" stamp="1766471230174" textual="false" version="1.0"/>
+</session>

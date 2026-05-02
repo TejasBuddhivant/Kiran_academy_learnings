@@ -1,0 +1,14 @@
+package com.DAOimpl;
+
+import com.DAO.DepartmentDAO;
+import com.pojos.Department;
+
+public class DepartmentDAOimpl implements DepartmentDAO {
+
+	@Override
+	public void addDepartment(Department dept) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

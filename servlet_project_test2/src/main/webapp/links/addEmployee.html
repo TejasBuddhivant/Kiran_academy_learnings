@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Employee</title>
+
+  <style>
+    body{
+        font-family: Arial;
+        background:#0f172a;
+        color:white;
+        text-align:center;
+    }
+
+    .form-box{
+        background:#1e293b;
+        width:350px;
+        margin:60px auto;
+        padding:25px;
+        border-radius:10px;
+    }
+
+    input,button{
+        width:90%;
+        padding:10px;
+        margin:10px;
+    }
+
+    button{
+        background:#06b6d4;
+        border:none;
+        font-weight:bold;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<h2>Add New Employee</h2>
+
+<div class="form-box">
+
+  <form action="/servlet_project_test2/servlet_project_test2/AddEmployeeServlet" method="post">
+
+    <input type="text" name="EmpName" placeholder="Enter Employee Name" required>
+
+    <input type="text" name="EmpDesignation" placeholder="Enter Designation" required>
+
+    <input type="number" name="EmpSalary" placeholder="Enter Salary" required>
+
+    <input type="text" name="EmpUserName" placeholder="Enter Username" required>
+
+    <input type="password" name="EmpPassword" placeholder="Enter Password" required>
+
+    <button type="submit">Add Employee</button>
+
+  </form>
+
+</div>
+
+</body>
+</html>

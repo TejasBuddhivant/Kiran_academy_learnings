@@ -1,0 +1,16 @@
+package HomeWork;
+
+public class loopingControlStatement {
+public static void main(String[] args) {
+//	using for loop from 33 to 55
+	
+	for(int k=33;k<=55;k++) {
+		System.out.print(k+" ");
+	}
+	
+	
+// using wihile loop
+	
+	while
+}
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+
+    <style>
+
+        /* ===== RESET ===== */
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        /* ===== BODY ===== */
+        body{
+            height:100vh;
+            background:linear-gradient(135deg,#000000,#0f172a,#020617);
+            color:white;
+            text-align:center;
+            overflow:hidden;
+        }
+
+        /* ===== GLOW EFFECT ===== */
+        .glow{
+            position:absolute;
+            width:400px;
+            height:400px;
+            background:#00ffd5;
+            filter:blur(160px);
+            opacity:0.15;
+            animation:move 10s infinite alternate;
+        }
+
+        @keyframes move{
+            from{transform:translate(-250px,-150px);}
+            to{transform:translate(250px,150px);}
+        }
+
+        /* ===== HEADER ===== */
+        h1{
+            margin-top:50px;
+            font-size:40px;
+            color:#00ffd5;
+            letter-spacing:2px;
+        }
+
+        /* ===== CONTAINER ===== */
+        .container{
+            margin-top:60px;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            gap:20px;
+        }
+
+        /* ===== BUTTON STYLE ===== */
+        .btn{
+            width:280px;
+            padding:14px;
+            background:rgba(20,20,20,0.9);
+            color:#00ffd5;
+            text-decoration:none;
+            font-size:18px;
+            border-radius:12px;
+            border:1px solid #00ffd5;
+            transition:0.35s;
+            backdrop-filter:blur(10px);
+            box-shadow:0 0 15px rgba(0,255,213,0.15);
+        }
+
+        /* ===== BUTTON HOVER ===== */
+        .btn:hover{
+            background:#00ffd5;
+            color:black;
+            transform:scale(1.07);
+            box-shadow:0 0 20px #00ffd5;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer{
+            position:absolute;
+            bottom:20px;
+            width:100%;
+            color:#aaa;
+            font-size:14px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="glow"></div>
+
+<h1>Admin Dashboard</h1>
+
+<div class="container">
+
+    <a class="btn" href="/servlet_project_test2/links/addEmployee.html">
+         Add New Employee
+    </a>
+
+    <a class="btn" href="/servlet_project_test2/links/DeleteEmployee.html">
+         Delete Employee
+    </a>
+
+    <a class="btn" href="/servlet_project_test2/links/ShowEmployee.jsp">
+         Show All Employees
+    </a>
+
+    <a class="btn" href="/servlet_project_test2/links/SearchEmployee.jsp">
+         Search Employee
+    </a>
+
+</div>
+
+<div class="footer">
+    Employee Management System . Admin Panel
+</div>
+
+</body>
+</html>

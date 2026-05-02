@@ -1,0 +1,108 @@
+<%@ page import="com.pojo.Employee" %>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Search Employee</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#0f172a;
+    color:white;
+    text-align:center;
+}
+
+.box{
+    background:#1e293b;
+    width:350px;
+    margin:60px auto;
+    padding:25px;
+    border-radius:10px;
+}
+
+input,button{
+    width:90%;
+    padding:10px;
+    margin:10px;
+}
+
+button{
+    background:#06b6d4;
+    border:none;
+    font-weight:bold;
+}
+
+table{
+    margin:auto;
+    margin-top:30px;
+    border-collapse:collapse;
+    width:80%;
+    background:#1e293b;
+}
+
+th,td{
+    padding:12px;
+    border:1px solid #334155;
+}
+
+th{
+    background:#06b6d4;
+    color:black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Search Employee</h2>
+
+<form action="SearchEmployee" method="post">
+    <input type="text" name="EmpName"
+           placeholder="Enter Employee Name" required>
+    <button type="submit">Search</button>
+</form>
+</div>
+
+<%
+Employee emp = (Employee)request.getAttribute("employee");
+
+if(emp != null){
+%>
+
+<h2>Employee Record</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Last Name</th>
+<th>Email</th>
+<th>Designation</th>
+<th>User Type</th>
+</tr>
+
+<tr>
+<td><%= emp.getEmp_id() %></td>
+<td><%= emp.getFirst_name() %></td>
+<td><%= emp.getLast_name() %></td>
+<td><%= emp.getEmail() %></td>
+<td><%= emp.getPost() %></td>
+<td><%= emp.getType() %></td>
+</tr>
+
+</table>
+
+<%
+} else if(request.getParameter("EmpName") != null){
+%>
+
+<h3>No Employee Found</h3>
+
+<%
+}
+%>
+
+</body>
+</html>
