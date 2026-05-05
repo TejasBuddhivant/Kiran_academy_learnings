@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validation Buttons</title>
+</head>
+<body>
+
+<form onsubmit="return validateForm()">
+
+    <!-- Phone -->
+    <label>Phone:</label>
+    <input type="text" id="phone">
+    <button type="button" onclick="validatePhone()">Check Phone</button>
+    <span id="phoneError" style="color:red;"></span>
+    <br><br>
+
+    <!-- Email -->
+    <label>Email:</label>
+    <input type="text" id="email">
+    <button type="button" onclick="validateEmail()">Check Email</button>
+    <span id="emailError" style="color:red;"></span>
+    <br><br>
+
+    <!-- Password -->
+    <label>Password:</label>
+    <input type="password" id="password">
+    <button type="button" onclick="validatePassword()">Check Password</button>
+    <span id="passwordError" style="color:red;"></span>
+    <br><br>
+
+    <!-- Final Submit -->
+    <button type="submit">Submit</button>
+
+</form>
+
+<script>
+
+// Regex
+const phoneRegex = /^[6-9]\d{9}$/;
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$/;
+
+// Phone
+function validatePhone() {
+    const phone = document.getElementById("phone").value;
+    const error = document.getElementById("phoneError");
+
+    if (!phoneRegex.test(phone)) {
+        error.innerText = "Invalid phone number";
+        return false;
+    } else {
+        error.innerText = "✔ Valid";
+        error.style.color = "green";
+        return true;
+    }
+}
+
+// Email
+function validateEmail() {
+    const email = document.getElementById("email").value;
+    const error = document.getElementById("emailError");
+
+    if (!emailRegex.test(email)) {
+        error.innerText = "Invalid email";
+        return false;
+    } else {
+        error.innerText = "✔ Valid";
+        error.style.color = "green";
+        return true;
+    }
+}
+
+// Password
+function validatePassword() {
+    const password = document.getElementById("password").value;
+    const error = document.getElementById("passwordError");
+
+    if (!passwordRegex.test(password)) {
+        error.innerText = "Weak password";
+        return false;
+    } else {
+        error.innerText = "✔ Strong";
+        error.style.color = "green";
+        return true;
+    }
+}
+
+// Final Submit Check
+function validateForm() {
+    return validatePhone() && validateEmail() && validatePassword();
+}
+
+</script>
+
+</body>
+</html>
